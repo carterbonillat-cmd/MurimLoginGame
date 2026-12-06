@@ -38,6 +38,7 @@ local LevelUpEffectEvent = getOrCreateRemoteEvent("LevelUpEffect")
 local ToggleSprintEvent = getOrCreateRemoteEvent("ToggleSprint")
 local ToggleMeditateEvent = getOrCreateRemoteEvent("ToggleMeditate")
 local MeleeAttackEvent = getOrCreateRemoteEvent("MeleeAttack")
+local RequestProfileEvent = getOrCreateRemoteEvent("RequestProfile")
 local UseSkillEvent = getOrCreateRemoteEvent("UseSkill")
 local CombatVFXEvent = getOrCreateRemoteEvent("CombatVFX")
 
@@ -2615,6 +2616,20 @@ AllocateStatEvent.OnServerEvent:Connect(function(player: Player, statName: any, 
 
 	applyStatsToCharacter(player, profile)
 	syncClient(player)
+end)
+
+-- Lets a UI that loads late ask for the profile again (StatusMenu does).
+local LastProfileRequest: { [number]: number } = {}
+RequestProfileEvent.OnServerEvent:Connect(function(player: Player)
+	local now = os.clock()
+	if now - (LastProfileRequest[player.UserId] or 0) < 1 then
+		return
+	end
+	LastProfileRequest[player.UserId] = now
+	syncClient(player)
+end)
+Players.PlayerRemoving:Connect(function(player: Player)
+	LastProfileRequest[player.UserId] = nil
 end)
 
 EquipSkillEvent.OnServerEvent:Connect(function(player: Player, slotIndex: any, skillId: any)
