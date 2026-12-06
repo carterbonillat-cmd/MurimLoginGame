@@ -1,0 +1,47 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="shared.css"><style>
+:root{--paper:#ebe1cc;--paper-2:#e2d6bd;--ink:#1f1a15;--ink-2:#5c5247;--ink-3:#8f8474;--rule:#c9bb9f;--seal:#b0321f;--seal-ink:#f6ecdc;--shade:rgba(10,8,6,.45);
+--serif:"Cormorant Garamond",serif;--cjk:"Noto Serif SC",serif;--sans:"Inter",sans-serif;}
+.dim{background:var(--shade)}
+.panel{position:absolute;left:64px;top:70px;width:800px;height:600px;background:var(--paper);color:var(--ink);display:grid;grid-template-columns:200px minmax(0,1fr);box-shadow:0 30px 80px var(--shade);}
+nav{border-right:1px solid var(--rule);padding:40px 0 0 32px;font-family:var(--serif);font-size:21px;font-weight:500;display:flex;flex-direction:column;gap:14px;color:var(--ink-2)}
+nav span.on{color:var(--ink);font-weight:700;position:relative}
+nav span.on::before{content:"";position:absolute;left:-18px;top:4px;bottom:4px;width:3px;background:var(--seal)}
+main{padding:40px 44px 0 44px;position:relative}
+h1{font-family:var(--serif);font-weight:600;font-size:54px;line-height:1;margin:0}
+.realm{max-width:440px;font-family:var(--serif);font-size:20px;color:var(--ink-2);margin-top:8px}
+.realm em{font-style:normal;color:var(--seal);font-weight:600}
+.seal{position:absolute;right:44px;top:36px;width:92px;height:92px;background:var(--seal);color:var(--seal-ink);display:grid;place-items:center;text-align:center;transform:rotate(-3deg)}
+.seal strong{font-family:var(--serif);font-size:46px;line-height:.9;display:block}
+.seal small{font-family:var(--sans);font-size:12px}
+.rows{margin-top:36px;border-top:1px solid var(--ink)}
+.row{display:grid;grid-template-columns:64px minmax(0,1fr) 80px 48px;align-items:center;padding:16px 0;border-bottom:1px solid var(--rule)}
+.g{font-family:var(--cjk);font-weight:900;font-size:38px;color:var(--ink)}
+.n{font-family:var(--serif);font-size:25px;font-weight:600}
+.e{font-family:var(--sans);font-size:14px;color:var(--ink-2);margin-top:2px}
+.e b{color:var(--seal);font-weight:600}
+.v{font-family:var(--serif);font-size:44px;font-weight:600;text-align:right;padding-right:16px}
+.add{width:40px;height:40px;border:1.5px solid var(--ink);display:grid;place-items:center;font-family:var(--sans);font-size:22px;background:transparent;color:var(--ink)}
+.row.hot{background:var(--paper-2)}
+.row.hot .add{background:var(--seal);border-color:var(--seal);color:var(--seal-ink)}
+.keys{position:absolute;left:0;right:0;bottom:0;border-top:1px solid var(--rule);padding:12px 44px;font-family:var(--sans);font-size:13px;color:var(--ink-3);display:flex;gap:22px}
+kbd{font-family:var(--sans);border:1px solid var(--ink-3);padding:1px 6px;margin-right:6px;color:var(--ink-2)}
+.tip{font-family:var(--sans);font-size:13px;color:var(--ink-3);margin-top:14px}
+</style></head><body>
+<div class="scene"><i></i><i></i><i></i><i></i><b></b></div><div class="dim"></div>
+<div class="panel">
+ <nav><span class="on">Status</span><span>Martial arts</span><span>World and sect</span><span>Gear</span><span>Forge</span><span>Bounties</span><span>Path</span><span>Rankings</span><span>Social</span></nav>
+ <main>
+  <h1>Status</h1>
+  <div class="realm">Mortal Awakening. <em>Breakthrough ready</em>.</div>
+  <div class="seal"><div><strong>2</strong><small>points</small></div></div>
+  <div class="rows">
+   <div class="row hot"><div class="g">力</div><div><div class="n">Strength</div><div class="e">Physical damage 41 <b>to 45</b></div></div><div class="v">5</div><button class="add">+</button></div>
+   <div class="row"><div class="g">速</div><div><div class="n">Agility</div><div class="e">Walk speed 34, jump 78</div></div><div class="v">45</div><button class="add">+</button></div>
+   <div class="row"><div class="g">體</div><div><div class="n">Stamina</div><div class="e">Max HP 298</div></div><div class="v">5</div><button class="add">+</button></div>
+   <div class="row"><div class="g">神</div><div><div class="n">Intelligence</div><div class="e">Max Qi 238, Qi meridian 21</div></div><div class="v">5</div><button class="add">+</button></div>
+  </div>
+  <div class="tip">Shift-click to spend five at once.</div>
+  <div class="keys"><span><kbd>J</kbd>close</span><span><kbd>G</kbd>gear</span><span><kbd>C</kbd>meditate</span></div>
+ </main>
+</div>
+</body></html>

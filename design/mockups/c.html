@@ -1,0 +1,48 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="shared.css"><style>
+:root{--glass:rgba(14,20,30,.82);--line:rgba(140,190,230,.18);--text:#e8eef5;--text-2:#8ea0b4;--text-3:#5d6d80;--cyan:#56c7f0;--cyan-ink:#06131c;--red:#ef6a6a;--blue:#5a9cf5;--violet:#9d86f0;--shade:rgba(4,8,14,.35);
+--sans:"Inter",sans-serif;--mono:"JetBrains Mono",monospace;--cjk:"Noto Serif SC",serif;}
+.dim{background:var(--shade)}
+.panel{position:absolute;left:48px;top:48px;width:560px;background:var(--glass);backdrop-filter:blur(14px);border:1px solid var(--line);color:var(--text);font-family:var(--sans)}
+.top{padding:24px 28px 18px;border-bottom:1px solid var(--line)}
+.tabs{display:flex;gap:18px;font-size:13px;color:var(--text-3);flex-wrap:wrap}
+.tabs .on{color:var(--cyan);font-weight:600}
+.id{display:flex;align-items:flex-end;justify-content:space-between;margin-top:22px}
+h1{margin:0;font-size:30px;font-weight:600}
+.realm{font-size:14px;color:var(--text-2);margin-top:4px}
+.realm b{color:var(--cyan);font-weight:500}
+.pts{text-align:right;font-size:13px;color:var(--text-2)}
+.pts span{display:block;font-family:var(--mono);font-size:40px;color:var(--cyan);font-weight:600;line-height:1}
+.row{display:grid;grid-template-columns:44px minmax(0,1fr) 70px 36px;align-items:center;padding:14px 28px;border-bottom:1px solid var(--line)}
+.g{font-family:var(--cjk);font-weight:600;font-size:22px;color:var(--text-2)}
+.n{font-size:16px;font-weight:500}
+.e{font-size:13px;color:var(--text-2);margin-top:2px}
+.e b{color:var(--cyan);font-weight:500}
+.v{font-family:var(--mono);font-size:26px;text-align:right;padding-right:14px}
+.add{width:32px;height:32px;border:1px solid var(--line);background:transparent;color:var(--text);font-size:18px}
+.row.hot{background:rgba(86,199,240,.07)}
+.row.hot .add{background:var(--cyan);color:var(--cyan-ink);border-color:var(--cyan)}
+.vit{padding:20px 28px;display:grid;gap:12px}
+.bar{display:grid;grid-template-columns:70px minmax(0,1fr) 110px;align-items:center;font-size:13px;color:var(--text-2)}
+.bar i{height:4px;background:var(--c)}
+.bar span:last-child{font-family:var(--mono);color:var(--text);text-align:right}
+.keys{padding:12px 28px;border-top:1px solid var(--line);display:flex;gap:20px;font-size:12px;color:var(--text-3)}
+kbd{font-family:var(--mono);border:1px solid var(--line);padding:0 5px;margin-right:5px;color:var(--text-2)}
+</style></head><body>
+<div class="scene"><i></i><i></i><i></i><i></i><b></b></div><div class="dim"></div>
+<div class="panel">
+ <div class="top">
+  <div class="tabs"><span class="on">Status</span><span>Arts</span><span>World</span><span>Gear</span><span>Forge</span><span>Bounties</span><span>Path</span><span>Rankings</span><span>Social</span></div>
+  <div class="id"><div><h1>Status</h1><div class="realm">Mortal Awakening, <b>breakthrough ready</b></div></div><div class="pts"><span>2</span>points</div></div>
+ </div>
+ <div class="row hot"><div class="g">力</div><div><div class="n">Strength</div><div class="e">Physical damage 41 <b>to 45</b></div></div><div class="v">5</div><button class="add">+</button></div>
+ <div class="row"><div class="g">速</div><div><div class="n">Agility</div><div class="e">Walk speed 34, jump 78</div></div><div class="v">45</div><button class="add">+</button></div>
+ <div class="row"><div class="g">體</div><div><div class="n">Stamina</div><div class="e">Max HP 298</div></div><div class="v">5</div><button class="add">+</button></div>
+ <div class="row"><div class="g">神</div><div><div class="n">Intelligence</div><div class="e">Max Qi 238, meridian 21</div></div><div class="v">5</div><button class="add">+</button></div>
+ <div class="vit">
+  <div class="bar"><span>Health</span><i style="--c:var(--red)"></i><span>298 / 298</span></div>
+  <div class="bar"><span>Qi</span><i style="--c:var(--blue)"></i><span>238 / 238</span></div>
+  <div class="bar"><span>Exp</span><i style="--c:var(--violet)"></i><span>827 / 827</span></div>
+ </div>
+ <div class="keys"><span><kbd>J</kbd>close</span><span><kbd>G</kbd>gear</span><span><kbd>C</kbd>meditate</span><span><kbd>⇧</kbd>spend five</span></div>
+</div>
+</body></html>

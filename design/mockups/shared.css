@@ -1,0 +1,13 @@
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Noto+Serif+SC:wght@600;900&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap");
+:root{--scene-sky:#2a3140;--scene-ground:#4a3a36;--scene-bldg:#1d222c;--scene-neon:#3fb6c8;}
+html,body{margin:0;overflow-x:clip;}
+body{width:1280px;height:760px;position:relative;overflow:hidden;}
+.scene{position:absolute;inset:-30px;filter:blur(7px) saturate(.7);background:linear-gradient(var(--scene-sky) 0 55%,var(--scene-ground) 55%);}
+.scene i{position:absolute;bottom:45%;background:var(--scene-bldg);}
+.scene i:nth-child(1){left:2%;width:14%;height:40%}
+.scene i:nth-child(2){left:30%;width:10%;height:52%}
+.scene i:nth-child(3){left:55%;width:16%;height:36%}
+.scene i:nth-child(4){left:78%;width:20%;height:46%}
+.scene b{position:absolute;left:80%;top:18%;width:12%;height:3px;background:var(--scene-neon);}
+.dim{position:absolute;inset:0;}
+.cap{position:absolute;left:0;right:0;bottom:0;}

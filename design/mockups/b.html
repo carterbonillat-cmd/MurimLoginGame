@@ -1,0 +1,61 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="shared.css"><style>
+:root{--bg:#121419;--bg-2:#1a1d24;--line:#2b2f38;--text:#ece6da;--text-2:#9a958b;--text-3:#676359;--jade:#5fd3a6;--jade-dim:#2c5a4b;--gold:#e0b25c;--shade:rgba(6,7,10,.55);
+--serif:"Cormorant Garamond",serif;--cjk:"Noto Serif SC",serif;--sans:"Inter",sans-serif;}
+.dim{background:var(--shade)}
+.panel{position:absolute;left:64px;top:56px;width:1000px;height:640px;background:var(--bg);color:var(--text);box-shadow:0 30px 80px var(--shade);}
+header{display:flex;align-items:baseline;gap:28px;padding:22px 36px;border-bottom:1px solid var(--line);font-family:var(--sans);font-size:15px;color:var(--text-2)}
+header .on{color:var(--text);font-weight:600;box-shadow:0 2px 0 var(--jade);padding-bottom:6px}
+header .pts{margin-left:auto;color:var(--gold);font-weight:600}
+.body{display:grid;grid-template-columns:420px minmax(0,1fr);height:calc(100% - 64px)}
+.fig{position:relative;margin-top:20px;border-right:1px solid var(--line)}
+svg{position:absolute;inset:0;width:100%;height:100%}
+.node{position:absolute;transform:translate(-50%,-50%);width:58px;height:58px;border-radius:50%;background:var(--bg-2);border:1.5px solid var(--line);display:grid;place-items:center;font-family:var(--cjk);font-weight:900;font-size:24px;color:var(--text-2)}
+.node.on{border-color:var(--jade);color:var(--jade);box-shadow:0 0 0 6px var(--jade-dim)}
+.node span{position:absolute;top:64px;font-family:var(--sans);font-weight:500;font-size:13px;color:var(--text-2);white-space:nowrap}
+.node span.r{top:auto;left:72px}.node span.l{top:auto;right:72px}
+.side{padding:36px 40px}
+.realm{font-family:var(--sans);font-size:14px;color:var(--text-2)}
+.realm b{color:var(--gold);font-weight:600}
+h1{font-family:var(--serif);font-size:56px;font-weight:600;margin:10px 0 0;line-height:1}
+h1 small{font-family:var(--cjk);font-size:28px;color:var(--jade);margin-left:10px}
+.big{display:flex;align-items:baseline;gap:18px;margin-top:22px}
+.big .v{font-family:var(--serif);font-size:96px;font-weight:600;line-height:.8}
+.big .d{font-family:var(--sans);font-size:15px;color:var(--text-2)}
+.big .d b{display:block;color:var(--jade);font-size:22px;font-weight:600;margin-top:4px}
+.btn{margin-top:26px;display:inline-block;background:var(--jade);color:var(--bg);font-family:var(--sans);font-weight:600;font-size:15px;padding:12px 22px;border:0}
+.btn2{margin-left:10px;color:var(--text-2);font-family:var(--sans);font-size:14px}
+.list{margin-top:34px;border-top:1px solid var(--line)}
+.li{display:grid;grid-template-columns:minmax(0,1fr) auto;padding:13px 0;border-bottom:1px solid var(--line);font-family:var(--sans);font-size:15px}
+.li span:last-child{font-family:var(--serif);font-size:24px;font-weight:600}
+.li small{color:var(--text-3);margin-left:8px;font-size:13px}
+</style></head><body>
+<div class="scene"><i></i><i></i><i></i><i></i><b></b></div><div class="dim"></div>
+<div class="panel">
+ <header><span class="on">Status</span><span>Martial arts</span><span>World and sect</span><span>Gear</span><span>Forge</span><span>Bounties</span><span>Path</span><span>Rankings</span><span>Social</span><span class="pts">2 points</span></header>
+ <div class="body">
+  <div class="fig">
+   <svg viewBox="0 0 420 576" fill="none">
+    <g stroke="#2b2f38" stroke-width="2">
+     <path d="M210 130 L210 360 M150 170 L270 170 M150 170 L105 300 M270 170 L315 300 M180 360 L240 360 M180 360 L165 530 M240 360 L255 530"/>
+    </g>
+    <path d="M210 300 L210 170 L150 170 L105 300" stroke="#5fd3a6" stroke-width="3"/>
+   </svg>
+   <div class="node" style="left:210px;top:90px">神<span class="r">Intelligence 5</span></div>
+   <div class="node on" style="left:105px;top:300px">力<span>Strength 5</span></div>
+   <div class="node" style="left:210px;top:300px">體<span class="r">Stamina 5</span></div>
+   <div class="node" style="left:172px;top:450px">速<span class="l">Agility 45</span></div>
+  </div>
+  <div class="side">
+   <div class="realm">Mortal Awakening, <b>breakthrough ready</b></div>
+   <h1>Strength<small>力</small></h1>
+   <div class="big"><span class="v">5</span><span class="d">Physical damage 41<b>to 45 with one point</b></span></div>
+   <button class="btn">Temper Strength</button><span class="btn2">Shift for five</span>
+   <div class="list">
+    <div class="li"><span>Max HP<small>Stamina</small></span><span>298</span></div>
+    <div class="li"><span>Max Qi<small>Intelligence</small></span><span>238</span></div>
+    <div class="li"><span>Qi meridian<small>Realm and level</small></span><span>21</span></div>
+   </div>
+  </div>
+ </div>
+</div>
+</body></html>
