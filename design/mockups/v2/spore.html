@@ -1,0 +1,71 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Instrument+Sans:wght@400;500;600&family=Noto+Serif+SC:wght@600&display=swap" rel="stylesheet">
+<style>
+/* Hallmark · mockup · theme: spore (dealt 2/3, seed murim-cultivation-rpg-game-aa25·a12d9f41) · spore: cellar · pink read as plum blossom · signature: the points figure, set huge in pink */
+:root{
+ --color-paper:oklch(15% 0.012 60);--color-paper-2:oklch(19% 0.014 58);--color-paper-3:oklch(24% 0.02 50);
+ --color-ink:oklch(93% 0.022 85);--color-ink-2:oklch(84% 0.022 78);--color-muted:oklch(67% 0.02 70);--color-rule:oklch(31% 0.016 60);
+ --color-accent:oklch(77% 0.09 30);--color-accent-2:oklch(86% 0.06 30);--color-accent-ink:oklch(15% 0.012 60);
+ --scene-a:oklch(30% 0.03 250);--scene-b:oklch(34% 0.04 30);--scene-c:oklch(20% 0.02 250);--shade:oklch(8% 0.01 60 / 0.55);
+ --font-display:"Young Serif",Georgia,serif;--font-body:"Instrument Sans",system-ui,sans-serif;--font-cjk:"Noto Serif SC",serif;
+}
+html,body{margin:0;overflow-x:clip}
+body{width:1280px;height:760px;position:relative;overflow:hidden;font-family:var(--font-body);color:var(--color-ink)}
+.scene{position:absolute;inset:-30px;filter:blur(8px) saturate(.6);background:linear-gradient(var(--scene-a) 0 55%,var(--scene-b) 55%)}
+.scene i{position:absolute;bottom:45%;background:var(--scene-c)}
+.scene i:nth-child(1){left:2%;width:14%;height:40%}.scene i:nth-child(2){left:30%;width:10%;height:52%}.scene i:nth-child(3){left:55%;width:16%;height:36%}.scene i:nth-child(4){left:78%;width:20%;height:46%}
+.dim{position:absolute;inset:0;background:var(--shade)}
+.panel{position:absolute;left:40px;top:36px;width:1200px;height:580px;background:var(--color-paper);border-radius:14px;box-shadow:0 16px 40px var(--shade);display:grid;grid-template-columns:200px 360px minmax(0,1fr);overflow:hidden}
+nav{padding:34px 0 0 30px;display:flex;flex-direction:column;gap:13px;font-size:15px;color:var(--color-muted);border-right:1px solid var(--color-rule)}
+nav .on{color:var(--color-ink);font-family:var(--font-display);font-size:22px;margin-bottom:6px}
+nav .keys{margin-top:auto;padding-bottom:26px;font-size:12px;line-height:1.9}
+kbd{font:500 11px var(--font-body);color:var(--color-ink-2);border:1px solid var(--color-rule);border-radius:999px;padding:1px 7px;margin-right:6px}
+.fig{margin:22px;background:var(--color-paper-2);border-radius:14px;padding:30px 28px;display:flex;flex-direction:column}
+.fig .realm{font-size:14px;color:var(--color-muted)}
+.fig h1{font-family:var(--font-display);font-weight:400;font-size:34px;line-height:1.02;margin:6px 0 0;letter-spacing:-.012em}
+.fig .big{margin-top:auto;font-family:var(--font-display);font-size:230px;line-height:.78;color:var(--color-accent);letter-spacing:-.03em}
+.fig .lab{font-family:var(--font-display);font-size:20px;margin-top:14px}
+.fig .note{font-size:13px;color:var(--color-muted);margin-top:6px}
+.list{padding:34px 40px 0 18px}
+.list header{display:flex;justify-content:space-between;font-size:13px;color:var(--color-muted);padding-bottom:12px;border-bottom:1px solid var(--color-rule)}
+.row{display:grid;grid-template-columns:minmax(0,1fr) 80px 104px;align-items:center;padding:24px 0;border-bottom:1px solid var(--color-rule)}
+.n{font-family:var(--font-display);font-size:32px;line-height:1}
+.n small{font-family:var(--font-cjk);font-size:16px;color:var(--color-muted);margin-left:10px}
+.e{font-size:14px;color:var(--color-ink-2);margin-top:6px}
+.v{font-family:var(--font-display);font-size:36px;text-align:right;padding-right:22px}
+.pill{height:40px;border-radius:999px;border:0;font:600 14px var(--font-body);color:var(--color-ink);background:transparent;box-shadow:inset 0 0 0 1.5px var(--color-ink-2)}
+.pill:focus-visible{outline:2px solid var(--color-accent-2);outline-offset:2px}
+.row.on{background:var(--color-paper-3);margin:0 -18px;padding-left:18px;padding-right:18px;border-radius:10px;border-bottom-color:transparent}
+.row.on .pill{background:var(--color-accent);color:var(--color-accent-ink);box-shadow:none}
+.hud{position:absolute;left:40px;right:40px;bottom:24px;display:grid;grid-template-columns:320px minmax(0,1fr) 320px;align-items:end}
+.vit{font-size:12px;color:var(--color-muted)}
+.vrow{display:grid;grid-template-columns:30px minmax(0,1fr) 70px;gap:10px;align-items:center;margin-top:6px}
+.vrow i{height:5px;border-radius:999px;background:var(--color-ink-2)}
+.vrow i.hp{background:var(--color-accent)}
+.vrow span:last-child{color:var(--color-ink);text-align:right}
+.hot{display:flex;gap:8px;justify-content:center}
+.slot{width:62px;height:62px;border-radius:14px;background:var(--color-paper);display:grid;place-items:center;font-family:var(--font-cjk);font-size:24px;position:relative}
+.slot small{position:absolute;left:7px;top:4px;font:500 11px var(--font-body);color:var(--color-muted)}
+.slot.lock{background:transparent;box-shadow:inset 0 0 0 1px var(--color-rule);color:var(--color-muted)}
+.obj{font-size:13px;color:var(--color-ink-2);text-align:right;line-height:1.45}
+</style></head><body>
+<div class="scene"><i></i><i></i><i></i><i></i></div><div class="dim"></div>
+<div class="panel">
+ <nav><span class="on">Status</span><span>Martial arts</span><span>World and sect</span><span>Gear</span><span>Forge</span><span>Bounties</span><span>Path</span><span>Rankings</span><span>Social</span>
+  <div class="keys"><kbd>J</kbd>close<br><kbd>G</kbd>gear<br><kbd>C</kbd>meditate</div></nav>
+ <div class="fig"><div class="realm">Mortal Awakening, breakthrough ready</div><h1>Temper the body before the tribulation.</h1>
+  <div class="big">2</div><div class="lab">points to spend</div><div class="note">Shift-click a stat to spend five.</div></div>
+ <div class="list">
+  <header><span>Stat</span><span>What it does now</span></header>
+  <div class="row on"><div><div class="n">Strength<small>力</small></div><div class="e">Physical damage 41, then 45</div></div><div class="v">5</div><button class="pill">Temper</button></div>
+  <div class="row"><div><div class="n">Agility<small>速</small></div><div class="e">Walk speed 34, jump 78</div></div><div class="v">45</div><button class="pill">Temper</button></div>
+  <div class="row"><div><div class="n">Stamina<small>體</small></div><div class="e">Max HP 298</div></div><div class="v">5</div><button class="pill">Temper</button></div>
+  <div class="row"><div><div class="n">Intelligence<small>神</small></div><div class="e">Max Qi 238, meridian 21</div></div><div class="v">5</div><button class="pill">Temper</button></div>
+ </div>
+</div>
+<div class="hud">
+ <div class="vit"><div class="vrow"><span>HP</span><i class="hp"></i><span>298 / 298</span></div><div class="vrow"><span>Qi</span><i></i><span>238 / 238</span></div><div class="vrow"><span>Exp</span><i></i><span>827 / 827</span></div></div>
+ <div class="hot"><div class="slot"><small>1</small>拳</div><div class="slot"><small>2</small>炎</div><div class="slot"><small>3</small>燕</div><div class="slot"><small>4</small>百</div><div class="slot lock"><small>R</small>天</div></div>
+ <div class="obj">Blood Moon tonight: materials doubled, more exp.</div>
+</div>
+</body></html>

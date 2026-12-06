@@ -1,0 +1,95 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Geist:wght@400;500;600&family=Noto+Serif+SC:wght@600&display=swap" rel="stylesheet">
+<style>
+/* Hallmark · mockup · theme: kiln (dealt 3/3, seed murim-cultivation-rpg-game-aa25·a12d9f41) · kiln: ember · Boska swapped for Gloock (Fontshare unreachable) · signature: the realm ramp, ash to white heat */
+:root{
+ --color-paper:oklch(13% 0.012 40);--color-paper-2:oklch(17.5% 0.016 40);--color-paper-3:oklch(22% 0.018 40);
+ --color-ink:oklch(94% 0.02 80);--color-ink-2:oklch(84% 0.025 70);--color-muted:oklch(72% 0.03 60);--color-faint:oklch(52% 0.03 50);
+ --color-rule:oklch(96% 0.01 80 / 0.12);--color-accent:oklch(70% 0.2 45);--color-accent-ink:oklch(14% 0.02 40);
+ --heat-1:oklch(22% 0.07 22);--heat-2:oklch(40% 0.16 27);--heat-3:oklch(60% 0.21 36);--heat-4:oklch(76% 0.19 56);--heat-5:oklch(89% 0.14 78);--heat-6:oklch(98% 0.04 95);
+ --scene-a:oklch(30% 0.03 250);--scene-b:oklch(34% 0.04 30);--scene-c:oklch(20% 0.02 250);--shade:oklch(8% 0.01 40 / 0.55);
+ --font-display:"Gloock",Georgia,serif;--font-body:"Geist",system-ui,sans-serif;--font-cjk:"Noto Serif SC",serif;
+}
+html,body{margin:0;overflow-x:clip}
+body{width:1280px;height:760px;position:relative;overflow:hidden;font-family:var(--font-body);color:var(--color-ink)}
+.scene{position:absolute;inset:-30px;filter:blur(8px) saturate(.6);background:linear-gradient(var(--scene-a) 0 55%,var(--scene-b) 55%)}
+.scene i{position:absolute;bottom:45%;background:var(--scene-c)}
+.scene i:nth-child(1){left:2%;width:14%;height:40%}.scene i:nth-child(2){left:30%;width:10%;height:52%}.scene i:nth-child(3){left:55%;width:16%;height:36%}.scene i:nth-child(4){left:78%;width:20%;height:46%}
+.dim{position:absolute;inset:0;background:var(--shade)}
+.panel{position:absolute;left:40px;top:36px;width:840px;height:572px;background:var(--color-paper);border-radius:28px;box-shadow:0 50px 90px -30px var(--shade);overflow:hidden}
+.tabs{display:flex;gap:26px;padding:22px 36px 0;font-size:14px;color:var(--color-muted)}
+.tabs .on{color:var(--color-ink);font-weight:500;position:relative}
+.tabs .on::after{content:"";position:absolute;left:0;right:0;bottom:-11px;height:2px;background:var(--color-accent)}
+.tabs .close{margin-left:auto;color:var(--color-faint)}
+.realm{display:grid;grid-template-columns:minmax(0,1fr) 150px;gap:32px;padding:34px 36px 26px;border-top:1px solid var(--color-rule);margin-top:10px}
+h1{font-family:var(--font-display);font-weight:400;font-size:44px;line-height:1;margin:0;letter-spacing:-.02em}
+.sub{font-size:15px;color:var(--color-ink-2);margin-top:8px}
+.ramp{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px;margin-top:22px;position:relative}
+.ramp span{height:8px;border-radius:999px}
+.ramp span:nth-child(1){background:var(--heat-1)}.ramp span:nth-child(2){background:var(--heat-2);opacity:.6}.ramp span:nth-child(3){background:var(--heat-3);opacity:.5}.ramp span:nth-child(4){background:var(--heat-4);opacity:.42}.ramp span:nth-child(5){background:var(--heat-5);opacity:.34}.ramp span:nth-child(6){background:var(--heat-6);opacity:.26}
+.ramp::after{content:"";position:absolute;left:calc(16.66% - 2px);top:-6px;width:2px;height:20px;background:var(--color-ink)}
+.names{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px;margin-top:9px;font-size:12px;color:var(--color-faint)}
+.names span:first-child{color:var(--color-ink-2)}
+.pts{text-align:right}
+.pts strong{display:block;font-family:var(--font-display);font-weight:400;font-size:84px;line-height:.85;letter-spacing:-.03em}
+.pts span{font-size:13px;color:var(--color-muted)}
+.well{margin:0 24px;background:var(--color-paper-2);border:1px solid var(--color-rule);border-radius:16px}
+.row{display:grid;grid-template-columns:52px minmax(0,1fr) 90px 92px;align-items:center;padding:13px 16px;border-top:1px solid var(--color-rule)}
+.row:first-child{border-top:0}
+.g{font-family:var(--font-cjk);font-size:24px;color:var(--color-muted);text-align:center}
+.n{font-size:16px;font-weight:500}
+.e{font-size:13px;color:var(--color-muted);margin-top:2px}
+.e b{color:var(--color-ink);font-weight:500}
+.v{font-family:var(--font-display);font-size:34px;text-align:right;padding-right:18px;letter-spacing:-.02em}
+.pill{height:38px;border-radius:999px;border:0;font:500 14px var(--font-body);color:var(--color-ink);background:transparent;box-shadow:inset 0 0 0 1px var(--color-rule)}
+.pill:focus-visible{outline:2px solid var(--heat-4);outline-offset:2px}
+.row.on{background:var(--color-paper-3)}
+.row.on .pill{background:var(--color-accent);color:var(--color-accent-ink);box-shadow:none}
+.foot{display:flex;gap:22px;padding:16px 36px;font-size:12px;color:var(--color-faint)}
+kbd{font:500 11px var(--font-body);color:var(--color-ink-2);border:1px solid var(--color-rule);border-radius:6px;padding:1px 6px;margin-right:6px}
+.hud{position:absolute;right:40px;top:36px;width:300px;background:var(--color-paper);border-radius:20px;padding:18px 20px}
+.hud .who{font-family:var(--font-display);font-size:20px}
+.hud .where{font-size:12px;color:var(--color-muted);margin:2px 0 14px}
+.bar{display:grid;grid-template-columns:34px minmax(0,1fr) 72px;align-items:center;gap:10px;font-size:12px;color:var(--color-muted);margin-top:8px}
+.bar i{height:4px;border-radius:999px;background:var(--c)}
+.bar span:last-child{text-align:right;color:var(--color-ink);font-variant-numeric:tabular-nums}
+.obj{position:absolute;right:40px;top:206px;width:300px;background:var(--color-paper);border-radius:20px;padding:16px 20px;font-size:13px;color:var(--color-ink-2);line-height:1.45}
+.obj b{display:block;color:var(--color-ink);font-weight:500;margin-bottom:4px}
+.hot{position:absolute;left:50%;bottom:26px;transform:translateX(-50%);display:flex;gap:10px;align-items:flex-start}
+.slot{width:84px;text-align:center;font-size:11px;white-space:nowrap;color:var(--color-ink-2)}
+.slot div{position:relative;height:64px;border-radius:16px;background:var(--color-paper);border:1px solid var(--color-rule);display:grid;place-items:center;font-family:var(--font-cjk);font-size:26px;color:var(--color-ink);margin-bottom:6px}
+.slot div small{position:absolute;left:8px;top:5px;font:500 11px var(--font-body);color:var(--color-faint)}
+.slot.lock div{color:var(--color-faint);border-style:dashed}
+.sep{width:1px;height:48px;background:var(--color-rule);margin:8px 6px 0}
+</style></head><body>
+<div class="scene"><i></i><i></i><i></i><i></i></div><div class="dim"></div>
+<div class="panel">
+ <div class="tabs"><span class="on">Status</span><span>Martial arts</span><span>World and sect</span><span>Gear</span><span>Forge</span><span>Bounties</span><span>Path</span><span>Rankings</span><span>Social</span><span class="close"><kbd>J</kbd>close</span></div>
+ <div class="realm">
+  <div><h1>Mortal Awakening</h1><div class="sub">Breakthrough ready. Face your tribulation on the Path to reach Qi Condensation.</div>
+   <div class="ramp"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+   <div class="names"><span>Mortal</span><span>Qi Condensation</span><span>Foundation</span><span>Core Formation</span><span>Nascent Soul</span><span>Transcendent</span></div></div>
+  <div class="pts"><strong>2</strong><span>points to temper</span></div>
+ </div>
+ <div class="well">
+  <div class="row on"><div class="g">力</div><div><div class="n">Strength</div><div class="e">Physical damage 41, <b>45 with one point</b></div></div><div class="v">5</div><button class="pill">Temper</button></div>
+  <div class="row"><div class="g">速</div><div><div class="n">Agility</div><div class="e">Walk speed 34, jump 78</div></div><div class="v">45</div><button class="pill">Temper</button></div>
+  <div class="row"><div class="g">體</div><div><div class="n">Stamina</div><div class="e">Max HP 298</div></div><div class="v">5</div><button class="pill">Temper</button></div>
+  <div class="row"><div class="g">神</div><div><div class="n">Intelligence</div><div class="e">Max Qi 238, meridian 21</div></div><div class="v">5</div><button class="pill">Temper</button></div>
+ </div>
+ <div class="foot"><span><kbd>Shift</kbd>temper five</span><span><kbd>G</kbd>gear</span><span><kbd>C</kbd>meditate</span></div>
+</div>
+<div class="hud"><div class="who">Hunter</div><div class="where">Modern Hunter District, unaffiliated</div>
+ <div class="bar"><span>HP</span><i style="--c:var(--heat-3)"></i><span>298 / 298</span></div>
+ <div class="bar"><span>Qi</span><i style="--c:var(--color-ink-2)"></i><span>238 / 238</span></div>
+ <div class="bar"><span>Exp</span><i style="--c:var(--heat-5)"></i><span>827 / 827</span></div></div>
+<div class="obj"><b>Breakthrough ready</b>Face your tribulation for Qi Condensation on the Path. Blood Moon: materials doubled, more exp.</div>
+<div class="hot">
+ <div class="slot"><div><small>1</small>拳</div>Strike</div>
+ <div class="slot"><div><small>2</small>炎</div>Qi Palm</div>
+ <div class="slot"><div><small>3</small>燕</div>Swallow Glide</div>
+ <div class="slot"><div><small>4</small>百</div>Hundred Paces</div>
+ <span class="sep"></span>
+ <div class="slot lock"><div><small>R</small>天</div>Level 10</div>
+</div>
+</body></html>
